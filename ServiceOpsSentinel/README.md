@@ -1,6 +1,6 @@
 # Syntengro Vision Blueprint: Syntengro Vision ServiceOps Sentinel™
 
-## 1. Conceptual Extraction (The Clean Architecture Specification)
+## 1. Architecture Specification
 * **Core Domain Concept:** Enterprise IT service desk, compliance audit streaming, and asset lifecycle tracking designed for regulated environments.
 * **Abstracted Data Model (Generic Schema):**
   * `TicketID` (Autonumber / Integer, Primary Key)
@@ -21,12 +21,12 @@
   * **Zero-Loop Audit Pipeline:** Asynchronous event decoupling—separating transactional operational intake from compliance audit persistence across isolated tables to prevent circular trigger cascades.
   * **Event-Driven SecOps Dispatch:** Trigger-buffered Adaptive Cards routed to dedicated operational review channels via automated webhook connectors.
 
-## 2. Syntengro Vision Blueprint Asset Spec
+## 2. Product Positioning
 * **Asset Name:** Syntengro Vision ServiceOps Sentinel™ (Enterprise ITSM & Automated Compliance Logging Platform)
 * **Target Audience:** Regulated enclaves requiring auditable change management and IT governance (CMMC/NIST compliance targets, defense contractors, medical/HIPAA clinics, legal firms).
 * **Key Differentiator:** Eliminates invisible administrative modifications, unmonitored ticket alterations, and untracked hardware servicing by decoupling live ticket interaction from an immutable, append-only compliance audit ledger.
 
-## 3. Deliverables for Your Personal Environment & GitHub
+## 3. Build Roadmap
 * **A. Data Provisioning & Mock Seed Script:** Included as `Deploy-ServiceOpsSchema.ps1` in the blueprint root directory to provision clean SharePoint Lists (`ServiceOps_Tickets` and `ServiceOps_ComplianceLogs`) with generic mock seed data.
 * **B. Clean Canvas App Build Patterns:** Built using responsive auto-layout containers with zero absolute coordinate positioning ($X/Y$ bindings) and decoupled Power Fx initialization routines.
 * **C. Architecture & Threat Model Documentation:**
@@ -45,3 +45,7 @@
   * **Compliance Alignment Breakdown:**
     * **NIST SP 800-171 Rev. 2 / CMMC Level 2 AU.L2-3.3.1 (Audit Logging):** Architecture enforces audit logging by capturing immutable, uneditable change events across ticket lifecycle transitions into a structurally segregated table (`ServiceOps_ComplianceLogs`).
     * **NIST SP 800-171 Rev. 2 / CMMC Level 2 CM.L2-3.4.5 (Access Restrictions for Change):** Separates administrative triage rights from standard submission interfaces, logging modification deltas with authenticated system account stamps.
+
+---
+
+<sub>Built by <b>Alejandro (Alex) Cortez</b> · Founder &amp; Chief Solutions Architect, <a href="https://syntengrovision.com">Syntengro Vision</a> · San Diego, CA</sub>
